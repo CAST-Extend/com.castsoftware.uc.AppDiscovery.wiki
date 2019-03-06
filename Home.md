@@ -14,7 +14,7 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
-  
+- [Using Bat File](#Bat)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
@@ -96,6 +96,15 @@ Two files will be generated :
 2. TCC configuration file to be used for configuring transactions  
  → Above file should be imported by AIA into TCC and then FP should be computed.
 
+<a name="Bat"></a>
+## Using Bat File
+If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
+Points to check before using bat tool.
+1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.AppBoundariesEntry-EndPoints_Bat.XXXX"(XXXX means version no).
+2. In this folder "onboarding.bat" file available. 
+3. Right click and open in notepad++.
+4. Provide the required details and then execute it.
+
 <a name="KnownIssues"></a>
 ## Known issues
 * none reported. Please report the issues to tooling team
@@ -105,7 +114,7 @@ Two files will be generated :
 add any if known enhancement
 
 ## Versions
-Version 1.0.0 Release Notes
+Version 1.0.2 Release Notes
 
 <a name="RN"></a>
 ##  Release Notes
