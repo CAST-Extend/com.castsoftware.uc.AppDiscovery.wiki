@@ -14,7 +14,7 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
-- [Using Bat File](#Bat)
+- [How to use Bat File](#Bat)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
@@ -98,7 +98,7 @@ Two files will be generated :
  → Above file should be imported by AIA into TCC and then FP should be computed.
 
 <a name="Bat"></a>
-## Using Bat File
+## How to use Bat File
 If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
 Points to check before using bat tool.
 1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.AppBoundariesEntry-EndPoints_Bat.XXXX"(XXXX means version no).
