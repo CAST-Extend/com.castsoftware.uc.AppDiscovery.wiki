@@ -18,6 +18,7 @@ The extension is published under GNU LGPL v3 open source license
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
+- [Version](#VR)
 
 ## **Introduction**
 
@@ -113,8 +114,9 @@ Points to check before using bat tool.
 ## Limitations and potential enhancements
 add any if known enhancement
 
+<a name="VR"></a>
 ## Versions
-Version 1.0.2 Release Notes
+Version 1.0.2 Added Bat tool file 
 
 <a name="RN"></a>
 ##  Release Notes
