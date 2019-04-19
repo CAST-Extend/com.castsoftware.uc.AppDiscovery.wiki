@@ -75,11 +75,11 @@ FP supported license key to be used
 
 <a name="Analysis"></a>
 ### Analysis processing
-The extension will work at application level (after all analyzers)
+The extension will work after snapshot level (after all analyzers)
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in "execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+The output will be shown in "Execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
@@ -101,7 +101,7 @@ Two files will be generated :
 ## How to use Bat File
 If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
 Points to check before using bat tool.
-1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.AppBoundariesEntry-EndPoints_Bat.XXXX"(XXXX means version no).
+1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.AppBoundariesEntry-EndPoints".
 2. In this folder "onboarding.bat" file available. 
 3. Right click and open in notepad++.
 4. Provide the required details and then execute it.
@@ -120,7 +120,7 @@ Version 1.0.2 Added Bat tool file
 
 <a name="RN"></a>
 ##  Release Notes
-First public version
+Version 1.0.3 Updated the Report file name 
  
 
 
