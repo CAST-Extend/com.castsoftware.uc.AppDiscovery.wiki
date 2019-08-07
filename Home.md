@@ -17,8 +17,8 @@ The extension is published under GNU LGPL v3 open source license
 - [How to use Bat File](#Bat)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
-- [Release Notes](#RN)
 - [Version](#VR)
+- [Release Notes](#RN)
 
 ## **Introduction**
 
@@ -116,12 +116,13 @@ add any if known enhancement
 
 <a name="VR"></a>
 ## Versions
-Version 1.0.2 Added Bat tool file 
+Version 1.0.4 
 
 <a name="RN"></a>
 ##  Release Notes
-Version 1.0.3 Updated the Report file name 
-Version 1.0.4 added the config.property file to provide the schema credential details in case its different from the default 
+* Version 1.0.2 Added Bat tool file
+* Version 1.0.3 Updated the Report file name 
+* Version 1.0.4 added the config.property file to provide the schema credential details in case its different from the default 
  
 
 
