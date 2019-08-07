@@ -121,6 +121,7 @@ Version 1.0.2 Added Bat tool file
 <a name="RN"></a>
 ##  Release Notes
 Version 1.0.3 Updated the Report file name 
+Version 1.0.4 added the config.property file to provide the schema credential details in case its different from the default 
  
 
 
